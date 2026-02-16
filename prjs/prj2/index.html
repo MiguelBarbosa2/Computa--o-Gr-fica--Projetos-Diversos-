@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Projeto 02 - Tank</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="./app.js"></script>
+</head>
+
+<body>
+    <canvas id="gl-canvas" width="128" height="128"></canvas>
+
+    <div id="overlay">
+        <div><b>Info</b></div>
+        <div>Corrent View: <span id="curView"></span></div>
+        <div>Power of tank: <span id="poten"></span></div>
+        <div>Number of targets: <span id="tarLim"></span></div>
+        <div>Targets hit: <span id="tarsDown"></span></div>
+    </div>
+
+    <div id="legend">
+        <span id="hide">
+            <b>Keys</b><br>
+            'h': Toggle this panel<br>
+            '0': Toggle 1/4 views<br>
+            '1': Front view<br>
+            '2': Left view<br>
+            '3': Top view<br>
+            '4': 4th view<br>
+            '5': First person view<br>
+            '8': Toggle 4th view (Oblique vs Axonometric)<br>
+            '9': Parallel vs Perspective<br>
+            ' ': Toggle wireframe/solid<br>
+            'q': Move forward<br>
+            'e': Move backward<br>
+            'w': Raise cannon<br>
+            's': Lower cannon<br>
+            'a': Rotate cabin ccw<br>
+            'd': Rotate cabin cw<br>
+            'z': Shot tomatos<br>
+            'p': Increase shot power<br>
+            'o': Decrease shot power<br>
+            't': Spawn target<br>
+            'r': Reset view params<br>
+            '←': Increase theta/l<br>
+            '→': Decrease theta/l<br>
+            '↑': Increase gamma/alpha<br>
+            '↓': Decrease gamma/alpha<br>
+        </span>
+    </div>
+</body>
+
+</html>

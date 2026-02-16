@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto 01 - WebGL</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <canvas id="gl-canvas" width="512" height="512"></canvas>
+
+        <div id="overlay">
+            <div><b>Info</b></div>
+            <div>Corrent Curve: <span id="fam"></span></div>
+            <div>Number of Points: <span id="points"></span></div>
+            <div>Point size: <span id="pointSize"></span></div>
+            <div>Animation orientation: <span id="aniOrien"></span></div>
+            <div>t max: <span id="valT"></span></div>
+            <div>Corrent Paramater: <span id="param"></span></div>
+            <div>Coefs: [<span id="valA"></span>, <span id="valB"></span><span id="coefC">,
+                    <span id="valC"></span></span>]
+            </div>
+        </div>
+
+        <div id="legend">
+            <span id="hide">
+                <b>Keys</b><br>
+                'h': Toggle this panel<br>
+                '1': Curve 1<br>
+                '2': Curve 2<br>
+                '3': Curve 3<br>
+                '4': Curve 4<br>
+                '5': Curve 5<br>
+                '6': Curve 6<br>
+                '7': Curve 7<br>
+                '↑': Increase coefficient<br>
+                '↓': Decrease coefficient<br>
+                '←': Chosse previous coefficient<br>
+                '→': Chosse next coefficient<br>
+                'PgUp': Increase upper limit<br>
+                'PgDn': Decrese upper limit<br>
+                ' ': Toggle animation<br>
+                'i': Chosse animation orientation<br>
+                'w': Increase point size<br>
+                's': Descrese point size<br>
+                'r': Reset coefficient<br>
+                'p': Toggle Points/Lines<br>
+            </span>
+        </div>
+    </div>
+
+    <script src="./view.js"></script>
+    <script src="./curve.js"></script>
+    <script type="module" src="./app.js"></script>
+</body>
+
+</html>
